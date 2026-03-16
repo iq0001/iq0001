@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi 👋 I'm Jean-Marie Martin
 
-<!--
-**iq0001/iq0001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science student at LaSalle College in Montreal, Canada.
 
-Here are some ideas to get you started:
+I am passionate about software development and building real-world applications using object-oriented programming.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 💻 Technologies
+
+- Java
+- C#
+- Swift
+- HTML / CSS
+- Git & GitHub
+
+---
+
+## 🚀 Projects
+
+### Restaurant Order System
+Final project focused on Object-Oriented Programming concepts such as inheritance, polymorphism, encapsulation, and exception handling.
+
+### QuickShop
+Java-based application demonstrating core programming and application design concepts.
+
+### FoodPassport
+Mobile application built with Swift focusing on user interface and mobile development.
+
+---
+
+## 📚 Currently Learning
+
+- Software Engineering
+- Database Systems
+- Mobile App Development
+- System Design
+
+---
+
+## 📍 Location
+Montreal, Quebec, Canada
+
